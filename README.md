@@ -28,7 +28,7 @@ A case study that runs from market landscape to user research to a shipped proto
 | [Iris Classifier](https://github.com/chiragpc2004/Iris-classifier) · [live](https://iris-classifier-one.vercel.app) | Full-stack ML web app with a deployed Random Forest model | React, FastAPI, scikit-learn |
 | [AI Chatbot](https://github.com/chiragpc2004/AI_Chatbot) | LLM chat app that keeps conversation history | Streamlit, OpenRouter |
 | [Image-to-Story](https://github.com/chiragpc2004/Image-to-story) | Captions an image, then turns the caption into a story | Hugging Face Transformers |
-| [Eyebright](https://github.com/chiragpc2004/Teachable_Machine) | Train an image classifier in the browser | React, TensorFlow.js |
+| [Eyebright](https://github.com/chiragpc2004/Eyebright) | Train an image classifier in the browser | React, TensorFlow.js |
 | [IMDb Sentiment Analysis](https://github.com/chiragpc2004/Sentiment_Analysis_IMDb) | Classical ML vs. LSTM on 50K reviews | scikit-learn, XGBoost, Keras |
 
 ## 🧰 Toolkit
